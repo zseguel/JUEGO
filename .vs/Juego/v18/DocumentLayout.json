@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\barbaro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\barbaro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\sacerdote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\sacerdote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\personajeadicional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\personajeadicional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\armadura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\armadura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|c:\\users\\zairajudid\\downloads\\juego\\juego\\juego\\arma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A417E096-4B90-44E0-8FE2-786D9C89EF7C}|Juego\\Juego.csproj|solutionrelative:juego\\arma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Barbaro.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Barbaro.cs",
+              "RelativeDocumentMoniker": "Juego\\Barbaro.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Barbaro.cs",
+              "RelativeToolTip": "Juego\\Barbaro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:01.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Equipo.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Equipo.cs",
+              "RelativeDocumentMoniker": "Juego\\Equipo.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Equipo.cs",
+              "RelativeToolTip": "Juego\\Equipo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:03.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Personaje.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Personaje.cs",
+              "RelativeDocumentMoniker": "Juego\\Personaje.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Personaje.cs",
+              "RelativeToolTip": "Juego\\Personaje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:03.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sacerdote.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Sacerdote.cs",
+              "RelativeDocumentMoniker": "Juego\\Sacerdote.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Sacerdote.cs",
+              "RelativeToolTip": "Juego\\Sacerdote.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:03.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Program.cs",
+              "RelativeDocumentMoniker": "Juego\\Program.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Program.cs",
+              "RelativeToolTip": "Juego\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:03.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonajeAdicional.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\PersonajeAdicional.cs",
+              "RelativeDocumentMoniker": "Juego\\PersonajeAdicional.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\PersonajeAdicional.cs",
+              "RelativeToolTip": "Juego\\PersonajeAdicional.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:04.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Armadura.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Armadura.cs",
+              "RelativeDocumentMoniker": "Juego\\Armadura.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Armadura.cs",
+              "RelativeToolTip": "Juego\\Armadura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:04.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Arma.cs",
+              "DocumentMoniker": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Arma.cs",
+              "RelativeDocumentMoniker": "Juego\\Arma.cs",
+              "ToolTip": "C:\\Users\\Zairajudid\\Downloads\\Juego\\Juego\\Juego\\Arma.cs",
+              "RelativeToolTip": "Juego\\Arma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:46:04.443Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
